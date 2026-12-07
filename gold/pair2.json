@@ -1,0 +1,21 @@
+{
+  "pair_id": "Pfirsching-pair2",
+  "domain": "neuropharmacology / psychiatry",
+  "paper_a": {
+    "title": "NMDAR inhibition-independent antidepressant actions of ketamine metabolites",
+    "authors": "Zanos P, Moaddel R, Morris PJ, Georgiou P, Fischell J, Elmer GI, Alkondon M, Yuan P, Pribut HJ, Singh NS, Dossou KS, Fang Y, Huang XP, Mayo CL, Wainer IW, Albuquerque EX, Thompson SM, Thomas CJ, Zarate CA, Gould TD.",
+    "year": 2016,
+    "doi_or_url": "https://doi.org/10.1038/nature17998"
+  },
+  "paper_b": {
+    "title": "(2R,6R)-Hydroxynorketamine is not essential for the antidepressant actions of (R)-ketamine in mice",
+    "authors": "Yamaguchi JI, Toki H, Qu Y, Yang C, Koike H, Hashimoto K, Mizuno-Yasuhira A, Chaki S.",
+    "year": 2018,
+    "doi_or_url": "https://doi.org/10.1038/s41386-018-0084-y"
+  },
+  "conflicting_claim": "Whether metabolism of ketamine to (2R,6R)-hydroxynorketamine is essential for its antidepressant effects.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Results section “Metabolism of ketamine to (2R,6R)-HNK is necessary and sufficient to exert ketamine-related antidepressant actions,” Fig. 2f–j (with metabolite measurements in Fig. 2f–h). In mice, the authors compare ordinary racemic ketamine with 6,6-dideuteroketamine (d2-ketamine), a metabolically modified analogue that reduces formation of HNK while retaining similar NMDAR-binding affinity (Extended Data Fig. 2f–g). They measure brain ketamine/norketamine/HNK levels and compare antidepressant-like behavioural effects in the forced-swim and learned-helplessness tests (Fig. 2i–j). The reduced behavioural effect of d2-ketamine, together with the metabolite data, is the evidence used by the authors to argue that HNK formation contributes to ketamine's antidepressant-like effects. The experiments are in mice, not patients.",
+  "evidence_b": "Results, Figs. 1–3, particularly Fig. 2g–i and Fig. 3. Male C57BL/6 mice in an LPS-induced inflammation model received a CYP-inhibitor cocktail (5 mL/kg; ticlopidine 4 mg/mL plus 1-aminobenzotriazole/1-ABT 10 mg/mL) before (R)-ketamine. At 3 mg/kg (R)-ketamine, CYP-inhibitor pretreatment almost completely blocked formation of (2R,6R)-HNK (below the assay's quantification limit) while increasing plasma (R)-ketamine; under this condition the lower (R)-ketamine dose reduced immobility in the forced-swim test, whereas 3 mg/kg without inhibitors did not (Fig. 2). The authors also tested naïve male ICR mice in the tail-suspension test 24 h after 10 or 30 mg/kg (R)-ketamine with or without the same inhibitor cocktail (Fig. 3). The paper therefore finds that suppressing HNK formation does not eliminate the behavioural effect, but the inhibitors also raise exposure to the parent (R)-ketamine, an important interpretive qualification.",
+  "explanation": "Zanos et al. infer from d2-ketamine's reduced HNK formation and weaker antidepressant-like behavioural effects that metabolism to HNK is important. Yamaguchi et al. find that CYP inhibition nearly eliminates measurable (2R,6R)-HNK formation without abolishing the behavioural effect of (R)-ketamine. Their result is not a clean test of HNK removal alone, because CYP inhibition also increases exposure to unmetabolized (R)-ketamine. The studies also differ in the ketamine preparation/enantiomer tested and in their behavioural protocols."
+}

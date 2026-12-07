@@ -1,0 +1,62 @@
+{
+  "pair1_a": {
+    "pmid": "14625373",
+    "pmcid": "PMC299963",
+    "doi": "10.1073/pnas.2435171100",
+    "title": "Ethanol enhances alpha 4 beta 3 delta and alpha 6 beta 3 delta gamma-aminobutyric acid type A receptors at low concentrations known to affect humans",
+    "authors": "Wallner M, Hanchar HJ, Olsen RW.",
+    "journal": null,
+    "year": "2003",
+    "abstract_chars": 1618
+  },
+  "pair1_b": {
+    "pmid": "17521845",
+    "pmcid": "PMC2040030",
+    "doi": "10.1016/j.alcohol.2007.03.006",
+    "title": "Studies of ethanol actions on recombinant delta-containing gamma-aminobutyric acid type A receptors yield contradictory results",
+    "authors": "Borghese CM, Harris RA.",
+    "journal": null,
+    "year": "2007",
+    "abstract_chars": 944
+  },
+  "pair2_a": {
+    "pmid": "27144355",
+    "pmcid": "PMC4922311",
+    "doi": "10.1038/nature17998",
+    "title": "NMDAR inhibition-independent antidepressant actions of ketamine metabolites",
+    "authors": "Zanos P, Moaddel R, Morris PJ, Georgiou P, Fischell J, Elmer GI, Alkondon M, Yuan P, Pribut HJ, Singh NS, Dossou KS, Fang Y, Huang XP, Mayo CL, Wainer IW, Albuquerque EX, Thompson SM, Thomas CJ, Zarate CA, Gould TD.",
+    "journal": null,
+    "year": "2016",
+    "abstract_chars": 1324
+  },
+  "pair2_b": {
+    "pmid": "29802366",
+    "pmcid": "PMC6046044",
+    "doi": "10.1038/s41386-018-0084-y",
+    "title": "(2R,6R)-Hydroxynorketamine is not essential for the antidepressant actions of (R)-ketamine in mice",
+    "authors": "Yamaguchi JI, Toki H, Qu Y, Yang C, Koike H, Hashimoto K, Mizuno-Yasuhira A, Chaki S.",
+    "journal": null,
+    "year": "2018",
+    "abstract_chars": 1957
+  },
+  "pair3_a": {
+    "pmid": "30153752",
+    "pmcid": "PMC6395554",
+    "doi": "10.1176/appi.ajp.2018.18020138",
+    "title": "Attenuation of Antidepressant Effects of Ketamine by Opioid Receptor Antagonism",
+    "authors": "Williams NR, Heifets BD, Blasey C, Sudheimer K, Pannu J, Pankow H, Hawkins J, Birnbaum J, Lyons DM, Rodriguez CI, Schatzberg AF.",
+    "journal": null,
+    "year": "2018",
+    "abstract_chars": 1903
+  },
+  "pair3_b": {
+    "pmid": "40795937",
+    "pmcid": "PMC12395335",
+    "doi": "10.1093/ijnp/pyaf056",
+    "title": "Antidepressant efficacy of ketamine plus naltrexone for major depression comorbid with alcohol use disorder: a randomized controlled trial",
+    "authors": "Yoon G, Pittman B, Ralevski E, Petrakis IL, Krystal JH.",
+    "journal": null,
+    "year": "2025",
+    "abstract_chars": 2599
+  }
+}

@@ -1,0 +1,27 @@
+Below are the abstracts of two scientific papers that address the same research question. Your job is to find out where they disagree by comparing their evidence step by step.
+
+=== PAPER A ===
+{paper_a}
+=== END OF PAPER A ===
+
+=== PAPER B ===
+{paper_b}
+=== END OF PAPER B ===
+
+Work in two steps, writing both steps inside <analysis></analysis> tags:
+
+Step 1 - Extraction. For PAPER A and for PAPER B separately, state:
+  (a) the research question,
+  (b) the main finding,
+  (c) the key method and population / experimental system.
+Use only information that is in the abstracts.
+
+Step 2 - Comparison. Compare the two extractions: which finding does each paper report on the same question, do the findings point in opposite directions or differ in size, and do the methods, populations, definitions or conditions differ in a way that could explain the difference?
+
+Then choose conflict_type from exactly one of these categories:
+{conflict_types}
+
+Finally, output the result inside <answer></answer> tags as a single JSON object with exactly these three keys and nothing else inside the tags:
+- "conflicting_claim": the main claim on which the two papers disagree (one sentence)
+- "conflict_type": one of the category names listed above
+- "explanation": two to four sentences explaining the disagreement

@@ -1,0 +1,21 @@
+{
+  "pair_id": "Pfirsching-pair3",
+  "domain": "clinical psychiatry",
+  "paper_a": {
+    "title": "Attenuation of Antidepressant Effects of Ketamine by Opioid Receptor Antagonism",
+    "authors": "Williams NR, Heifets BD, Blasey C, Sudheimer K, Pannu J, Pankow H, Hawkins J, Birnbaum J, Lyons DM, Rodriguez CI, Schatzberg AF.",
+    "year": 2018,
+    "doi_or_url": "https://doi.org/10.1176/appi.ajp.2018.18020138"
+  },
+  "paper_b": {
+    "title": "Antidepressant efficacy of ketamine plus naltrexone for major depression comorbid with alcohol use disorder: a randomized controlled trial",
+    "authors": "Yoon G, Pittman B, Ralevski E, Petrakis IL, Krystal JH.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1093/ijnp/pyaf056"
+  },
+  "conflicting_claim": "Whether the opioid antagonist naltrexone reduces the antidepressant effect of ketamine.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Methods/Study Design and Results, Figs. 1–2. This was a proposed double-blind, randomized-order crossover study in adults with treatment-resistant depression. Fourteen participants received at least one infusion; 12 completed both conditions. Participants received oral naltrexone 50 mg or placebo 45 minutes before a single IV ketamine infusion (0.5 mg/kg over 40 minutes), then crossed over to the other condition. The primary response definition was a ≥50% reduction in 17-item HAM-D score on post-infusion day 1. Seven of the 12 completers responded to ketamine plus placebo. In these responders, naltrexone substantially attenuated the day-1 antidepressant response; the paper reports 17-item HAM-D and 6-item HAM-D results, with MADRS also assessed. The planned study was stopped after the interim analysis.",
+  "evidence_b": "Design/Participants, Interventions and Results, especially Figs. 2–4. This was a 3-arm, randomized, double-blind, parallel-group trial in 65 adults with current major depressive disorder and alcohol use disorder (MADRS ≥20 and heavy drinking at least four times in the preceding month); 58 received at least one infusion. Participants received four weekly IV infusions of ketamine 0.5 mg/kg plus IM naltrexone 380 mg (n=20), ketamine plus IM saline (n=19), or midazolam plus IM saline (n=19). The depression outcome was MADRS. At the primary end-of-treatment assessment (week 3, 240 minutes after infusion), response rates (≥50% MADRS reduction) were 93.8%, 81.8% and 86.7%, respectively, with no significant between-group difference (P=.63; Fig. 3). The group-by-visit interaction for MADRS change at 240 minutes on infusion days was also not significant (P=.06; Fig. 4). This is not a two-arm equivalence test: the trial included a midazolam arm and was conducted in a specific MDD-plus-AUD population.",
+  "explanation": "Williams et al. studied adults with treatment-resistant depression using a single ketamine infusion in a crossover design; oral naltrexone (50 mg) was given 45 minutes before ketamine. Their interim analysis included 12 crossover completers, of whom seven met the ketamine-response criterion, and found marked attenuation of the acute response. Yoon et al. studied adults with both major depression and alcohol use disorder in a three-arm parallel RCT; participants received four weekly ketamine infusions with 380 mg intramuscular naltrexone or saline, with a midazolam-saline comparison arm. The studies therefore differ in clinical population, naltrexone formulation/dose, treatment schedule, and design. Yoon et al. found no significant between-group difference in MADRS outcomes during treatment, but this should not be read as proof of equivalence or as a direct replication of the single-infusion crossover experiment."
+}

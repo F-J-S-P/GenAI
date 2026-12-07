@@ -1,0 +1,21 @@
+{
+  "pair_id": "Pfirsching-pair1",
+  "domain": "neuropharmacology",
+  "paper_a": {
+    "title": "Ethanol enhances α4β3δ and α6β3δ γ-aminobutyric acid type A receptors at low concentrations known to affect humans",
+    "authors": "Wallner M, Hanchar HJ, Olsen RW.",
+    "year": 2003,
+    "doi_or_url": "https://doi.org/10.1073/pnas.2435171100"
+  },
+  "paper_b": {
+    "title": "Studies of ethanol actions on recombinant δ-containing γ-aminobutyric acid type A (GABAA) receptors yield contradictory results",
+    "authors": "Borghese CM, Harris RA.",
+    "year": 2007,
+    "doi_or_url": "https://doi.org/10.1016/j.alcohol.2007.03.006"
+  },
+  "conflicting_claim": "Whether δ-containing GABAA receptors (α4β3δ / α6β3δ) are enhanced by low, intoxicating-relevant ethanol concentrations (about 3 mM).",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Methods and Results, especially the ethanol concentration-response experiments (Fig. 3; see also the receptor-specific traces in the preceding figures): recombinant rat GABAA subunits were expressed in Xenopus laevis oocytes and currents were measured with submaximal GABA (EC20) while ethanol was co-applied. The authors report reproducible enhancement beginning at 3 mM for α4β3δ and α6β3δ receptors. For α6β3δ, the paper also illustrates ethanol enhancement with 10 μM GABA (EC95; Fig. 2C). The response is receptor-composition dependent: β3/δ-containing combinations are more ethanol-sensitive than corresponding β2- or γ2-containing combinations. The paper's central quantitative claim is the 3 mM threshold; avoid assigning a single percentage enhancement at 3 mM without reading values from the figure.",
+  "evidence_b": "Section “Lack of sensitivity to low concentrations of ethanol” and Figs. 1–4. Borghese & Harris report recombinant rat α4β3δ receptors expressed in Xenopus oocytes, with additional tests using human subunit cRNAs in oocytes and a stable L(tk−) cell line; they also discuss hippocampal-slice and CHO-cell results from related studies. In their oocyte experiments, ethanol modulation was assessed on EC20-GABA responses: 30 mM ethanol produced only a small potentiation (about 10%) and did not distinguish α4β3δ from α4β3 or α4β3γ2S; 100 mM produced larger but still non-selective potentiation (about 25–50%); differential effects appeared only at 300 mM. Figs. 3–4 vary the α:β:δ cRNA injection ratio from 1:1:10 to 1:1:0.01. Although the reduced δ-subunit ratio changed maximal GABA currents and zinc sensitivity, it did not change ethanol sensitivity (Fig. 4B). Thus the paper does not reproduce the low-millimolar sensitivity reported by Wallner et al.",
+  "explanation": "Wallner et al. report enhancement of recombinant δ-containing GABAA receptors at 3 mM ethanol, whereas Borghese & Harris do not reproduce low-concentration sensitivity. Borghese & Harris state that their rat-cDNA/oocyte protocol closely resembled the earlier work, verified δ-subunit incorporation pharmacologically, and found that changing δ-subunit expression did not restore ethanol sensitivity. The papers do not establish a definitive cause for the discrepancy; differences in functional receptor composition or recording conditions remain possible explanations, not demonstrated resolutions."
+}

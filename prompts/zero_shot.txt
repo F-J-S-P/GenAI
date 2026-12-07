@@ -1,0 +1,17 @@
+Here are the abstracts of two scientific papers that address the same research question. Identify the main claim they disagree on, the conflict type, and explain the disagreement.
+
+=== PAPER A ===
+{paper_a}
+=== END OF PAPER A ===
+
+=== PAPER B ===
+{paper_b}
+=== END OF PAPER B ===
+
+Choose conflict_type from exactly one of these categories:
+{conflict_types}
+
+Respond with a single JSON object and nothing else (no preamble, no code fences). It must contain exactly these three keys:
+- "conflicting_claim": the main claim on which the two papers disagree (one sentence)
+- "conflict_type": one of the category names listed above
+- "explanation": two to four sentences explaining the disagreement
