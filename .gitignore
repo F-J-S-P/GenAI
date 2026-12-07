@@ -1,1 +1,3 @@
 .zed
+.env
+__pycache__/
