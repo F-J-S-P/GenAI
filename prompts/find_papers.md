@@ -2,8 +2,8 @@
 
 ## Output
 
-| Disagreement type           | What it means                                                                            | Fitting papper pairs |
-| --------------------------- | ---------------------------------------------------------------------------------------- | -------------------- |
+| Disagreement type           | What it means                                                                            | Fitting paper pairs |
+| --------------------------- | ---------------------------------------------------------------------------------------- | ------------------- |
 | Contradictory results       | The studies report opposing findings for the same question.                              |
 | Methodological disagreement | Differences in methods, data, or experimental setups lead to differentconclusions.       |
 | Replication failure         | A later study cannot reproduce a result reported by an earlier study.                    |
@@ -17,7 +17,6 @@ Fill the markdown table above; if you end up with less than 3 different disagree
 
 I'm looking for specific research papers from pharmacological/health research.
 Use the appropriate plugins available to you,
-to find at least 6 paper pairs on the same question (one 'same question' per pair) 
-- each with a substantive disagreement (ideally different conflict types) -
+to find at least 6 paper pairs on the same question (one 'same question' per pair) - each with a substantive disagreement (ideally different conflict types) -
 about the general topic: Mechanisms of action of psychoactive substances.
 Limit your search to fully publicly accessible resources.
